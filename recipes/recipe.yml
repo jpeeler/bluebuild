@@ -25,7 +25,7 @@ modules:
         - errornointernet/packages
         - errornointernet/quickshell
         - lionheartp/Hyprland
-        - mineiro/satty
+        - mineiro/hyprland
         - yalter/niri
         - avengemedia/dms
         - scottames/vicinae
@@ -42,7 +42,7 @@ modules:
         - fcitx5-chinese-addons
         - fcitx5-configtool
         - fira-code-fonts
-        - fontawesome-fonts
+        - fontawesome-7-free-fonts
         - fuzzel
         - gnome-keyring
         - nautilus
@@ -62,7 +62,6 @@ modules:
         - bat
         - ddcutil
         - difftastic
-        - dutree
         - erofs-utils
         - eza
         - fd-find
