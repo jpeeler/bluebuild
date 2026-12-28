@@ -102,6 +102,8 @@ modules:
         - vicinae
         # brycensranch/gpu-screen-recorder-git
         - gpu-screen-recorder-ui
+        # Rex server (repo file in files/system/etc/yum.repos.d/rex.repo)
+        - rex
         # to review (copied from ublue-niri)
         - dbus-daemon
         - wireplumber
@@ -195,6 +197,7 @@ modules:
     system:
       enabled:
         - greetd
+        - rex.socket
       disabled:
         - gdm
 
