@@ -27,7 +27,8 @@ modules:
         - lionheartp/Hyprland
         - mineiro/hyprland
         - yalter/niri
-        - avengemedia/dms
+        - duxlabs/dux-repo
+        - duxlabs/dms
         - scottames/vicinae
         - brycensranch/gpu-screen-recorder-git
       files:
@@ -98,7 +99,7 @@ modules:
         - try
         - quickshell
         - dms
-        - dms-greeter
+        - dux-greeter
         - vicinae
         # brycensranch/gpu-screen-recorder-git
         - gpu-screen-recorder-ui
